@@ -6,7 +6,7 @@
   "author": "Backseed",
   "license": "MIT",
   "scripts": {
-    "build": "esbuild main.js --bundle --outfile=release.js",
+    "build": "esbuild main.js --bundle --platform=node --external:electron --outfile=release.js",
     "start": "electron-forge start",
     "package": "electron-forge package",
     "make": "electron-forge make",
@@ -31,10 +31,5 @@
     "@electron-forge/plugin-auto-unpack-natives": "^7",
     "electron": "^43.3.0",
     "electron-builder": "^26.8.1"
-  },
-  "browser": {
-    "fs": false,
-    "path": false,
-    "os": false
   }
 }
