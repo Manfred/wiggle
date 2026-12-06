@@ -17,6 +17,12 @@ Install node and yarn, then:
     npm run start
     npm run package
 
+# Update dependencies
+
+    npm i -g npm-check-updates
+    ncu -u
+	yarn install
+
 # Copyright
 
 * Wiggle includes BetterTTV from https://github.com/night/betterttv
